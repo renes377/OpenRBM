@@ -61,9 +61,11 @@ OpenRBM übernimmt nicht nur alle WinRBM-Funktionen, sondern erweitert sie um za
 - Während eines aktiven Chaos kann der Rennleiter mit den Zifferntasten **`1` bis `8`** der jeweiligen Spur direkt eine Einzelspur-Strafe zuweisen oder aberkennen (optische Verursacher-Markierung).
 
 ### 5. 1-Klick Hardware-Diagnose & Zero-Config Relais-Erkennung
-- **Geführter Testlauf**: Prüft im Tab *Verbindung* nacheinander Elektronik-Info (`GI;`), klassisches (`B1;/B0;`) und modernes (`B11;/B10;`) Relais-Protokoll, Startampel (`A1;/A0;`) und Lichtschranken – mit garantierter Sicherheitsabschaltung.
-- **Automatische Protokoll-Erkennung**: Stellt anhand der Vor-Ort-Beobachtungen das passende Relais-Protokoll dauerhaft selbst ein.
+- **Zwei implementierte Bepfe-Hardware-Varianten**: OpenRBM unterstützt ab Werk sowohl moderne (`B11;/B10;`) als auch klassische (`B1;/B0;`) Relais-Befehle.
+- **Geführter Testlauf**: Prüft im Tab *Verbindung* nacheinander Elektronik-Info (`GI;`), beide Relais-Varianten, Startampel (`A1;/A0;`) und Lichtschranken – mit garantierter Sicherheitsabschaltung.
+- **Automatische Protokoll-Erkennung**: Wählt anhand der kurzen Vor-Ort-Rückmeldung automatisch die passende Befehls-Variante aus und speichert sie dauerhaft.
 - **Auto-Report & ÜB-Warnung**: Lädt den vollständigen Diagnose-Bericht (`.txt`) automatisch herunter und warnt bei aktiver Hardware-Überbrückung (ÜB) inkl. kontextbezogener Fehlerhilfe.
+- **Weitere Bepfe-Revisionen**: Sollten Relais, Ampel oder Diodenerkennung bei einer abweichenden Hardware-Revision trotz Testlauf noch nicht sauber funktionieren, hilft ein kurzes **Schnittstellen-Log direkt aus WinRBM** (Spuren ein-/ausschalten, Ampel & Dioden auslösen) – damit lassen sich fehlende Befehls-Dialekte gezielt ergänzen.
 
 ### 6. Moderne Scoreboard-Layouts & Tastatur-Steuerung
 - **Drei responsive Layouts + Testbildschirm**: *Zeilen-Classic* (flaches Farbband), *Zeilen-Kacheln* (horizontale Kacheln) und *Spalten-Kacheln* (vertikale Spalten) sowie eine interaktive Live-Vorschau im Darstellungs-Tab.
