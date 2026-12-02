@@ -1,7 +1,7 @@
 # OpenRBM – Moderner Rennbahnmanager (Beta)
 
 [![Status](https://img.shields.io/badge/Status-Beta-amber.svg)](#)
-[![Version](https://img.shields.io/badge/Version-v0.6.32-blue.svg)](#)
+[![Version](https://img.shields.io/badge/Version-v0.7.0-blue.svg)](#)
 [![Lizenz](https://img.shields.io/badge/Lizenz-Proprietary%20Freeware-green.svg)](#)
 
 > **OpenRBM** ist eine moderne, offline-fähige Web- und Desktop-App zur vollständigen Ablösung des proprietären Programms **WinRBM 1.32** für Slotcar-Rennbahnen (kompatibel mit der originalen **Bepfe®-Impulselektronik**).
@@ -22,8 +22,8 @@ Die Anwendung kann direkt im Browser gestartet werden – ohne Installation:
 
 - **Hardware-Ansteuerung & Zeitmessung**:
   - Bis zu 8 Spuren, Zeitmessung mit ms-genauen Hardware-Zeitstempeln.
-  - Direkte serielle Steuerung der Bepfe-Elektronik über die native Browser **Web Serial API** (mit automatischem Reconnect nach F5).
-  - Fahrstrom-Relais-Steuerung und Ampelphasen.
+  - Direkte serielle Steuerung der Bepfe-Elektronik über die native Browser **Web Serial API** (Zero-Config: Multi-Port-Scan mit USB-Adapter-Priorisierung, automatisches DTR/RTS, Auto-Reconnect nach F5 & USB-Neuanschluss).
+  - Fahrstrom-Relais-Steuerung (Standard `B11;/B10;` & Klassisch `B1;/B0;` mit automatischer Erkennung im Diagnose-Testlauf) und Startampel-Ansteuerung (`A0;`–`A5;`).
 - **Klassische Rennmodi**:
   - Freies Training & Zeittraining (Minuten/Sekunden/Runden).
   - Einzelrennen (Runden- und Zeitmodus, Slot-Modus mit Kommarunden, F1-Modus, Volle Distanz).
@@ -38,10 +38,9 @@ OpenRBM übernimmt nicht nur alle WinRBM-Funktionen, sondern erweitert sie um za
 
 ### 1. Team- & Langstreckenrennen (Team-Modus)
 - **Mehrfahrer-Teams**: Teams mit 2 bis 6 Fahrern und fest zugewiesenem Team-Fahrzeug.
-- **Startfahrer-Wahl**: Flexible Zuweisung des Startfahrers in der Startaufstellung; automatischer Vorschlag des zuletzt aktiven Fahrers in Serienläufen.
-- **Fliegender Fahrerwechsel im laufenden Rennen**: Blitzschneller Fahrerwechsel per Hotkey (`Shift + 1..8`) oder Direktklick im Scoreboard – ohne das Rennen anhalten zu müssen.
+- **Startfahrer & Fahrerwechsel zwischen den Läufen**: Flexible Zuweisung des Fahrers in der Startaufstellung vor jedem Lauf; automatischer Vorschlag des zuletzt aktiven Fahrers in Serienläufen.
 - **Netto-Stint-Zeiterfassung**: Präzise Messung der tatsächlichen Fahrzeit je Fahrer (Standzeiten während Chaos werden automatisch herausgerechnet).
-- **Stint-Vorgaben**: Überwachung von Mindest- und Maximal-Stintzeiten.
+- **Stint-Vorgaben**: Überwachung von Mindest- und Maximal-Stintzeiten sowie Fahreranteilen.
 - **Dedizierte Team-Wertung**: Eigener Auswertungs-Tab **„👥 Team-Wertung“** mit vollständiger Stint-Historie, Runden und Bestzeiten pro Fahrer.
 
 ### 2. Crash-Checkpoint & 2-Minuten-Autosave (Weiterfahren nach Absturz)
@@ -60,6 +59,15 @@ OpenRBM übernimmt nicht nur alle WinRBM-Funktionen, sondern erweitert sie um za
 
 ### 4. Spurstrafen direkt im Chaos per Tastatur (`1..8`)
 - Während eines aktiven Chaos kann der Rennleiter mit den Zifferntasten **`1` bis `8`** der jeweiligen Spur direkt eine Einzelspur-Strafe zuweisen oder aberkennen (optische Verursacher-Markierung).
+
+### 5. 1-Klick Hardware-Diagnose & Zero-Config Relais-Erkennung
+- **Geführter Testlauf**: Prüft im Tab *Verbindung* nacheinander Elektronik-Info (`GI;`), klassisches (`B1;/B0;`) und modernes (`B11;/B10;`) Relais-Protokoll, Startampel (`A1;/A0;`) und Lichtschranken – mit garantierter Sicherheitsabschaltung.
+- **Automatische Protokoll-Erkennung**: Stellt anhand der Vor-Ort-Beobachtungen das passende Relais-Protokoll dauerhaft selbst ein.
+- **Auto-Report & ÜB-Warnung**: Lädt den vollständigen Diagnose-Bericht (`.txt`) automatisch herunter und warnt bei aktiver Hardware-Überbrückung (ÜB) inkl. kontextbezogener Fehlerhilfe.
+
+### 6. Moderne Scoreboard-Layouts & Tastatur-Steuerung
+- **Drei responsive Layouts + Testbildschirm**: *Zeilen-Classic* (flaches Farbband), *Zeilen-Kacheln* (horizontale Kacheln) und *Spalten-Kacheln* (vertikale Spalten) sowie eine interaktive Live-Vorschau im Darstellungs-Tab.
+- **Sichere Tastatur-Navigation**: Rennstarts und Stromfreigaben erfolgen streng ausschließlich per **Leertaste** (niemals versehentlich per `Enter`), `Enter` steuert Pause-Überspringen, Quali-Weiter und Abschluss-Review, zweistellige Restmeter-Eingaben springen automatisch zur nächsten Spur, und `ESC` schließt jedes Modal zuverlässig.
 
 ---
 
