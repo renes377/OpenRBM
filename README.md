@@ -1,7 +1,6 @@
-# OpenRBM – Moderner Rennbahnmanager (Beta)
+# OpenRBM – Moderner Rennbahnmanager
 
-[![Status](https://img.shields.io/badge/Status-Beta-amber.svg)](#)
-[![Version](https://img.shields.io/badge/Version-v0.7.10-blue.svg)](#)
+[![Version](https://img.shields.io/badge/Version-v0.8.1-blue.svg)](#)
 [![Lizenz](https://img.shields.io/badge/Lizenz-Proprietary%20Freeware-green.svg)](#)
 
 > **OpenRBM** ist eine moderne, offline-fähige Web- und Desktop-App zur vollständigen Ablösung des proprietären Programms **WinRBM 1.32** für Slotcar-Rennbahnen (kompatibel mit der originalen **Bepfe®-Impulselektronik**).
@@ -68,16 +67,20 @@ OpenRBM übernimmt nicht nur alle WinRBM-Funktionen, sondern erweitert sie um za
 - **Weitere Bepfe-Revisionen**: Sollten Relais, Ampel oder Diodenerkennung bei einer abweichenden Hardware-Revision trotz Testlauf noch nicht sauber funktionieren, hilft ein kurzes **Schnittstellen-Log direkt aus WinRBM** (Spuren ein-/ausschalten, Ampel & Dioden auslösen) – damit lassen sich fehlende Befehls-Dialekte gezielt ergänzen.
 
 ### 6. Moderne Scoreboard-Layouts & Tastatur-Steuerung
-- **Drei responsive Layouts + Testbildschirm**: *Zeilen-Classic* (flaches Farbband), *Zeilen-Kacheln* (horizontale Kacheln) und *Spalten-Kacheln* (vertikale Spalten) sowie eine interaktive Live-Vorschau im Darstellungs-Tab.
+- **Drei responsive Layouts + Testbildschirm**: *Zeilen-Classic* (flaches Farbband), *Zeilen-Kacheln* (horizontale Kacheln) und *Spalten-Kacheln* (vertikale Spalten) sowie eine interaktive Live-Vorschau im Darstellungs-Tab (inkl. 4:3-Skalierung bis 250 %).
 - **Sichere Tastatur-Navigation**: Rennstarts und Stromfreigaben erfolgen streng ausschließlich per **Leertaste** (niemals versehentlich per `Enter`), `Enter` steuert Pause-Überspringen, Quali-Weiter und Abschluss-Review, zweistellige Restmeter-Eingaben springen automatisch zur nächsten Spur, und `ESC` schließt jedes Modal zuverlässig.
+
+### 7. Meisterschaftstabellen & Saisonkalender
+- **Saisonverwaltung & Direktstart**: Kachel-Übersicht mit Serien-Logos und Direktstart (`▶ Rennen starten`), automatischem Laden der verknüpften Rennserie und automatischer Ergebnisübernahme bei Rennende (als ausfallsicherer Snapshot).
+- **Flexible Wertungsregeln**: Frei editierbares Punkteschema mit Presets (`DTSW`, `F1`, `Hanse GT / SLP`), Bonuspunkte für Pole (`Q`) und schnellste Runde (`R`), optionale nicht streichbare **Startpunkte pro Rennen**, Streichergebnisse (`Aus`, `Automatisch`, `Fest`), Spalte für **gewertete Läufe (`Gew.`)** sowie optionale **Runden-Spalte** pro Lauf.
+- **12-Monats-Saisonkalender & Gastbahnen**: Geplante Renntage vorab anlegen, verschieben und direkt Ergebnissen zuordnen – inkl. Gastbahn-Vorschlagsliste.
+- **Direktdruck & Export**: 1-Klick-A4-Querformatdruck (automatisch skaliert), Standalone-HTML-Export für Vereinswebseiten und CSV-Download.
 
 ---
 
-## 🛡️ Beta-Hinweis & Haftungsausschluss
+## 🛡️ Haftungsausschluss
 
-OpenRBM befindet sich aktuell im **Beta-Teststadium**. Die Software wurde mit größter Sorgfalt entwickelt und ausgiebig getestet.
-
-Dennoch erfolgt die Nutzung, insbesondere die Ansteuerung physischer Bahnstrom-Relais und Startampeln über serielle Schnittstellen, **auf eigene Verantwortung**. Es wird keine Haftung für Fehlmessungen, Rennentscheidungen oder Schäden an Hardware und Modellen übernommen (§ 521 BGB). Bitte beaufsichtigen Sie Bahnstrom und Hardware stets sorgfältig.
+Die Software wurde mit größter Sorgfalt entwickelt und ausgiebig getestet. Dennoch erfolgt die Nutzung, insbesondere die Ansteuerung physischer Bahnstrom-Relais und Startampeln über serielle Schnittstellen, **auf eigene Verantwortung**. Es wird keine Haftung für Fehlmessungen, Rennentscheidungen oder Schäden an Hardware und Modellen übernommen (§ 521 BGB). Bitte beaufsichtigen Sie Bahnstrom und Hardware stets sorgfältig.
 
 ---
 
