@@ -1,4 +1,4 @@
-const CACHE_NAME = 'openrbm-v0.8.5'
+const CACHE_NAME = 'openrbm-v0.8.6'
 const STATIC_ASSETS = [
   './',
   './index.html',
