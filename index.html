@@ -9,7 +9,9 @@
       }
       // Gespeichertes Theme (Standard: Hellmodus) sofort vor dem ersten Paint anwenden
       try {
-        var savedTheme = localStorage.getItem('openrbm-theme');
+        var savedTheme =
+          (window.electronAPI && window.electronAPI.getThemeSync && window.electronAPI.getThemeSync()) ||
+          localStorage.getItem('openrbm-theme');
         if (savedTheme === 'dark') {
           document.documentElement.classList.add('dark');
         } else {
@@ -68,7 +70,7 @@
     <meta name="apple-mobile-web-app-title" content="OpenRBM" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>OpenRBM – Moderner Rennbahnmanager</title>
-    <script type="module" crossorigin src="./assets/index-C4vLPBxh.js"></script>
+    <script type="module" crossorigin src="./assets/index-BxPtUuJk.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/lanes-DMtXslUF.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-react-3Lxq6o_B.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-dexie-BCH_mLoO.js">
