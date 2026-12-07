@@ -15,6 +15,16 @@ Die Anwendung kann direkt im Browser gestartet werden – ohne Installation:
 
 *(Voraussetzung für die serielle Hardware-Schnittstelle: Google Chrome, Microsoft Edge oder ein anderer Chromium-basierter Browser). Nicht für mobile Geräte geeignet.*
 
+## Windows Desktop-App (Offline `.exe`) herunterladen
+
+Für den dauerhaften, komplett browser-unabhängigen Betrieb am Vereinsrechner gibt es OpenRBM auch als eigenständige Windows-App (empfohlen – immun gegen „Browserdaten löschen“):
+
+**[OpenRBM für Windows herunterladen (aktuelles Release)](https://github.com/renes377/OpenRBM/releases/latest)**
+
+1. `OpenRBM-0.8.5-win64.zip` herunterladen und in einen beliebigen Ordner entpacken.
+2. `OpenRBM.exe` starten (startet in ~1–2 Sekunden, keine Installation erforderlich).
+3. **Updates:** Bei einer neuen Version einfach die neue ZIP entpacken und den alten Programmordner ersetzen – alle Fahrer, Bahnen, Rennen, Meisterschaften und Einstellungen liegen sicher in `%APPDATA%\OpenRBM` und bleiben vollständig erhalten.
+
 ---
 
 ## Hauptfunktionen (100% Feature-Parität zu WinRBM 1.32)
