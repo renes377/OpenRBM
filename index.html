@@ -7,7 +7,58 @@
       if (location.pathname.endsWith('/OpenRBM')) {
         location.replace(location.pathname + '/' + location.search + location.hash);
       }
+      // Gespeichertes Theme (Dark / Light) sofort vor dem ersten Paint anwenden (kein Dark-Flash)
+      try {
+        var savedTheme = localStorage.getItem('openrbm-theme');
+        if (savedTheme === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else if (savedTheme === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
     </script>
+    <style>
+      /* Sofortiger Ladebildschirm (wird beim React-Mount automatisch ersetzt) */
+      #openrbm-splash {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        background: #f8fafc;
+        color: #0f172a;
+      }
+      html.dark #openrbm-splash {
+        background: #0d1117;
+        color: #f1f5f9;
+      }
+      #openrbm-splash .splash-logo {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      #openrbm-splash .splash-spinner {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        border: 3px solid rgba(59, 130, 246, 0.25);
+        border-top-color: #3b82f6;
+        animation: openrbm-spin 0.8s linear infinite;
+      }
+      #openrbm-splash .splash-hint {
+        font-size: 13px;
+        opacity: 0.7;
+      }
+      @keyframes openrbm-spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="apple-touch-icon" href="./pwa-192x192.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
@@ -17,14 +68,20 @@
     <meta name="apple-mobile-web-app-title" content="OpenRBM" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>OpenRBM – Moderner Rennbahnmanager</title>
-    <script type="module" crossorigin src="./assets/index-CO6IKzZH.js"></script>
+    <script type="module" crossorigin src="./assets/index-K030Jjg8.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/lanes-DMtXslUF.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-react-3Lxq6o_B.js">
     <link rel="modulepreload" crossorigin href="./assets/vendor-dexie-BCH_mLoO.js">
-    <link rel="modulepreload" crossorigin href="./assets/sessionRecovery-mppDCMoD.js">
+    <link rel="modulepreload" crossorigin href="./assets/sessionRecovery-qCwbXfQ-.js">
     <link rel="stylesheet" crossorigin href="./assets/index-B2JrOWVy.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div id="openrbm-splash" role="status" aria-live="polite">
+        <div class="splash-logo"><span>🏁</span><span>OpenRBM</span></div>
+        <div class="splash-spinner"></div>
+        <div class="splash-hint">Wird gestartet…</div>
+      </div>
+    </div>
   </body>
 </html>
