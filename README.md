@@ -1,6 +1,6 @@
 # OpenRBM – Moderner Rennbahnmanager
 
-[![Version](https://img.shields.io/badge/Version-v0.8.13-blue.svg)](#)
+[![Version](https://img.shields.io/badge/Version-v0.8.14-blue.svg)](#)
 [![Lizenz](https://img.shields.io/badge/Lizenz-Proprietary%20Freeware-green.svg)](#)
 
 > **OpenRBM** ist eine moderne, offline-fähige Web- und Desktop-App zur vollständigen Ablösung des proprietären Programms **WinRBM 1.32** für Slotcar-Rennbahnen (kompatibel mit der originalen **Bepfe®-Impulselektronik**).
@@ -21,7 +21,7 @@ Für den dauerhaften, komplett browser-unabhängigen Betrieb am Vereinsrechner g
 
 **[OpenRBM für Windows herunterladen (aktuelles Release)](https://github.com/renes377/OpenRBM/releases/latest)**
 
-1. `OpenRBM-0.8.13-win64.zip` herunterladen und in einen beliebigen Ordner entpacken.
+1. `OpenRBM-0.8.14-win64.zip` herunterladen und in einen beliebigen Ordner entpacken.
 2. `OpenRBM.exe` starten (startet in ~1–2 Sekunden, keine Installation erforderlich).
 3. **Updates:** Bei einer neuen Version einfach die neue ZIP entpacken und den alten Programmordner ersetzen – alle Fahrer, Bahnen, Rennen, Meisterschaften und Einstellungen liegen sicher in `%APPDATA%\OpenRBM` und bleiben vollständig erhalten.
 
