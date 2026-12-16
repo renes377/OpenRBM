@@ -13,7 +13,17 @@ Die Anwendung kann direkt im Browser gestartet werden – ohne Installation:
 
 **[OpenRBM im Browser öffnen](https://renes377.github.io/OpenRBM/)**
 
-*(Voraussetzung für die serielle Hardware-Schnittstelle: Google Chrome, Microsoft Edge oder ein anderer Chromium-basierter Browser). Nicht für mobile Geräte geeignet.*
+*(Voraussetzung für serielle Hardware & Bluetooth auf Windows/macOS/Android: Google Chrome, Microsoft Edge oder ein anderer Chromium-basierter Browser).*
+
+### iPad / iPadOS mit Carrera Digital CU (Bluetooth über Bluefy)
+
+Auf dem iPad unterstützen Safari, Chrome und Edge aufgrund von Apple-Vorgaben (WebKit) kein Web Bluetooth. Für die drahtlose Verbindung zur **Carrera Digital CU (AppConnect)** auf dem iPad:
+
+1. Die kostenlose App **Bluefy – Web BLE Browser** aus dem Apple App Store installieren.
+2. **Wichtig:** Die `Control_Unit` darf **nicht** in den iPad-Bluetooth-Einstellungen verbunden sein (falls sie dort als *Verbunden* steht: antippen → *Trennen* / *Dieses Gerät ignorieren* und ggf. die Carrera-App schließen).
+3. In **Bluefy** die Adresse `https://renes377.github.io/OpenRBM/` öffnen.
+4. Unter *Einstellungen → Verbindungen* das Profil **Carrera Digital CU 30352** wählen und auf **Bluetooth verbinden** tippen.
+5. In der Geräteliste **`Control_Unit`** auswählen *(Tipp: Den Schalter für automatische Hintergrundverbindungen erst aktivieren, wenn die richtige `Control_Unit` verbunden ist; falsche Zuordnungen lassen sich in den Bluefy-Einstellungen durch Nach-links-Wischen wieder löschen)*.
 
 ## Windows Desktop-App (Offline `.exe`, Windows 10 / 11 64-Bit)
 
