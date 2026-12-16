@@ -1,0 +1,1 @@
+var e={subMode:`reference_lap`,targetLapS:8.5,maxLapTimeS:0,slowLapPenaltyS:5,dropWorstLaps:1,blindMode:!1};export{e as t};
