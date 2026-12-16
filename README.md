@@ -3,7 +3,7 @@
 [![Version](https://img.shields.io/badge/Version-v1.0.2-blue.svg)](#)
 [![Lizenz](https://img.shields.io/badge/Lizenz-Proprietary%20Freeware-green.svg)](#)
 
-> **OpenRBM** ist eine moderne, offline-fähige Web- und Desktop-App zur vollständigen Ablösung des proprietären Programms **WinRBM 1.32** für Slotcar-Rennbahnen (kompatibel mit der originalen **Bepfe®-Impulselektronik**).
+> **OpenRBM** ist eine moderne, offline-fähige Web- und Desktop-App zur vollständigen Ablösung des proprietären Programms **WinRBM 1.32** für Slotcar-Rennbahnen – kompatibel mit der originalen **Bepfe®-Impulselektronik** (Analog) sowie der **Carrera Digital Control Unit (CU 30352)** via USB & Bluetooth (BLE).
 
 ---
 
@@ -23,7 +23,7 @@ Für den dauerhaften, komplett browser-unabhängigen Betrieb am Vereinsrechner g
 
 1. `OpenRBM-1.0.2-win64.zip` herunterladen und in einen beliebigen Ordner entpacken.
 2. `OpenRBM.exe` starten (startet in ~1–2 Sekunden, keine Installation erforderlich).
-3. **Updates:** Bei einer neuen Version einfach die neue ZIP entpacken und den alten Programmordner ersetzen – alle Fahrer, Bahnen, Rennen, Meisterschaften und Einstellungen liegen sicher in `%APPDATA%\OpenRBM` und bleiben vollständig erhalten.
+3. **Updates:** Bei einer neuen Version einfach die neue ZIP entpacken und den alten Programmordner ersetzen – alle Fahrer, Bahnen, Rennen, Meisterschaften und Einstellungen liegen sicher in `%APPDATA%\bepfe-web` und bleiben vollständig erhalten.
 
 ## Windows 7 (32-Bit & 64-Bit) – Portables USB-Paket (`Start-OpenRBM.bat`)
 
@@ -44,15 +44,17 @@ Für ältere Vereinsrechner mit **Windows 7 (auch 32-Bit)** und ohne Internetans
   - Fahrstrom-Relais-Steuerung (Standard `B11;/B10;` & Klassisch `B1;/B0;` mit automatischer Erkennung im Diagnose-Testlauf) und Startampel-Ansteuerung (`A0;`–`A5;`).
 - **Klassische Rennmodi**:
   - Freies Training & Zeittraining (Minuten/Sekunden/Runden).
-  - Einzelrennen (Runden- und Zeitmodus, Slot-Modus mit Kommarunden, F1-Modus, Volle Distanz).
-  - Serienrennen mit automatischen Spurwechsel-Mustern (traditioneller Bepfe-Wechsel `1-3..4-2` oder sequentiell `1-2-3-4`) und Gruppenrotation.
+  - Einzelrennen (Runden- und Zeitmodus, Slot-Modus mit Kommarunden, F1-Modus, Volle Distanz) inkl. flexibler Startreihenfolge-Sortierung vor dem Start (manuell, nach Quali oder Meisterschaftstabelle).
+  - Serienrennen mit automatischen Spurwechsel-Mustern (traditioneller WinRBM-Wechsel `1, 3, 5, 7, 8, 6, 4, 2` inkl. einstellbarem Aussetzer-Punkt oder sequentiell `1-2-3-4`) und Gruppenrotation.
   - Integrierte Vollbild-Qualifikation mit Zufallsgenerator (`🎲 Würfeln`), Einzel-Quali und automatischer 8+7 Gruppenoptimierung.
+- **WinRBM-Datenbank-Import**:
+  - Direkter Import bestehender WinRBM-Datenbanken (`.mdb` / `.001`) für Bahnen, Fahrzeuge und Fahrer inkl. Fahrer-Fahrzeug-Zuordnung unter *Einstellungen → Allgemein*.
 
 ---
 
 ## Zusatzfunktionen gegenüber WinRBM
 
-OpenRBM übernimmt nicht nur alle WinRBM-Funktionen, sondern erweitert sie um zahlreiche moderne Profi-Features für Vereins- und Langstreckenrennen:
+OpenRBM übernimmt nicht nur alle WinRBM-Funktionen, sondern erweitert sie um zahlreiche moderne Profi-Features für Vereins-, Digital- und Langstreckenrennen:
 
 ### 1. Team- & Langstreckenrennen (Team-Modus)
 - **Mehrfahrer-Teams**: Teams mit 2 bis 6 Fahrern und fest zugewiesenem Team-Fahrzeug.
@@ -61,12 +63,22 @@ OpenRBM übernimmt nicht nur alle WinRBM-Funktionen, sondern erweitert sie um za
 - **Stint-Vorgaben**: Überwachung von Mindest- und Maximal-Stintzeiten sowie Fahreranteilen.
 - **Dedizierte Team-Wertung**: Eigener Auswertungs-Tab **„👥 Team-Wertung“** mit vollständiger Stint-Historie, Runden und Bestzeiten pro Fahrer.
 
-### 2. Crash-Checkpoint & 2-Minuten-Autosave (Weiterfahren nach Absturz)
+### 2. Carrera Digital Control Unit (CU 30352)
+- **USB-Seriell & Bluetooth (BLE)**: Direkte Verbindung zur Carrera Digital CU 30352 für bis zu 6 (bzw. 8) digitale Regler-IDs.
+- **Tank-Simulation & Pit Lane**: Konfigurierbare Kraftstoff-Simulation, Boxengassen-Erkennung und einstellbare Boxengassenstrafen mit Rundenfrist.
+- **Digitale Rennserien**: Eigene Digital-Serien- und Fairness-Rotation sowie Punktewertung mit Countback-Tiebreaker.
+
+### 3. Analoger Konstanz-Modus (Gleichmäßigkeits- / Sollzeitrennen)
+- **Drei Sollzeit-Varianten**: *Persönliche Referenzrunde*, *Feste Vorgabe* oder *Reine Konstanz*.
+- **Faire Regel-Engine**: Konfigurierbare Streichrunden (`0–2`), Anti-Schleich-Zeitlimit mit Strafzuschlag sowie doppelter Chaos-Ausroll-Schutz (Ausroll- und direkte Neustart-Runde bleiben unbewertet).
+- **Blind-Modus & Live-Auswertung**: Optionaler Blind-Modus (versteckt Einzelrunden-Delta und Referenzzeit auf dem Live-Scoreboard) sowie vollständige Podiums- und Runden-Detailauswertung inkl. „Beste Punktlandung“.
+
+### 4. Crash-Checkpoint & 2-Minuten-Autosave (Weiterfahren nach Absturz)
 - **Automatische Hintergrund-Sicherung**: Die Rennengine sichert während des Rennens alle **120 Sekunden (2 Minuten, konfigurierbar)** den kompletten Rennstand (Runden, Netto-Fahrzeiten, Einzelrunden, Teilrunden/Kommarunden).
 - **Nahtloses Weiterfahren**: Nach einem PC-Absturz, Stromausfall oder versehentlichem Schließen/F5 bietet OpenRBM sofort den **„Weiterfahren“-Dialog** an.
 - **Sicherheits-Wiederanlauf**: Nach der Wiederherstellung bleibt der Fahrstrom aus Sicherheitsgründen **AUS**, bis der Rennleiter den Start per Ampelsequenz explizit freigibt.
 
-### 3. Trainings-Warteschlange & Schiebeband-Rotation
+### 5. Trainings-Warteschlange & Schiebeband-Rotation
 - **Vollautomatische Rotation im Zeittraining**: Bei mehr anwesenden Fahrern als Bahnspuren rotieren die Fahrer vollautomatisch bei Turn-Ende durch.
 - **FIFO-Schiebeband**: Alle Fahrer rücken eine Spur weiter, der unterste reiht sich hinten in der Warteschlange ein, oben rückt der nächste ein.
 - **🎲 Würfelfunktion**: Mischt die Trainings-Warteschlange auf Knopfdruck nach dem Zufallsprinzip.
@@ -75,25 +87,29 @@ OpenRBM übernimmt nicht nur alle WinRBM-Funktionen, sondern erweitert sie um za
 - **Team-Training**: Auch Teams können als geschlossene Einheit trainieren und rotieren.
 - **Chaos-Pausensicherheit**: Bei Chaos während einer Turn-Pause friert der Countdown sofort ein – verhindert versehentliches Einschalten des Stroms.
 
-### 4. Spurstrafen direkt im Chaos per Tastatur (`1..8`)
+### 6. Spurstrafen direkt im Chaos per Tastatur (`1..8`)
 - Während eines aktiven Chaos kann der Rennleiter mit den Zifferntasten **`1` bis `8`** der jeweiligen Spur direkt eine Einzelspur-Strafe zuweisen oder aberkennen (optische Verursacher-Markierung).
 
-### 5. 1-Klick Hardware-Diagnose & Zero-Config Relais-Erkennung
+### 7. 1-Klick Hardware-Diagnose & Zero-Config Relais-Erkennung
 - **Zwei implementierte Bepfe-Hardware-Varianten**: OpenRBM unterstützt ab Werk sowohl moderne (`B11;/B10;`) als auch klassische (`B1;/B0;`) Relais-Befehle.
 - **Geführter Testlauf**: Prüft im Tab *Verbindung* nacheinander Elektronik-Info (`GI;`), beide Relais-Varianten, Startampel (`A1;/A0;`) und Lichtschranken – mit garantierter Sicherheitsabschaltung.
 - **Automatische Protokoll-Erkennung**: Wählt anhand der kurzen Vor-Ort-Rückmeldung automatisch die passende Befehls-Variante aus und speichert sie dauerhaft.
 - **Auto-Report & ÜB-Warnung**: Lädt den vollständigen Diagnose-Bericht (`.txt`) automatisch herunter und warnt bei aktiver Hardware-Überbrückung (ÜB) inkl. kontextbezogener Fehlerhilfe.
 - **Weitere Bepfe-Revisionen**: Sollten Relais, Ampel oder Diodenerkennung bei einer abweichenden Hardware-Revision trotz Testlauf noch nicht sauber funktionieren, hilft ein kurzes **Schnittstellen-Log direkt aus WinRBM** (Spuren ein-/ausschalten, Ampel & Dioden auslösen) – damit lassen sich fehlende Befehls-Dialekte gezielt ergänzen.
 
-### 6. Moderne Scoreboard-Layouts & Tastatur-Steuerung
+### 8. Moderne Scoreboard-Layouts, TV-Lesbarkeit & Tastatur-Steuerung
 - **Drei responsive Layouts + Testbildschirm**: *Zeilen-Classic* (flaches Farbband), *Zeilen-Kacheln* (horizontale Kacheln) und *Spalten-Kacheln* (vertikale Spalten) sowie eine interaktive Live-Vorschau im Darstellungs-Tab (inkl. 4:3-Skalierung bis 250 %).
-- **Sichere Tastatur-Navigation**: Rennstarts und Stromfreigaben erfolgen streng ausschließlich per **Leertaste** (niemals versehentlich per `Enter`), `Enter` steuert Pause-Überspringen, Quali-Weiter und Abschluss-Review, zweistellige Restmeter-Eingaben springen automatisch zur nächsten Spur, und `ESC` schließt jedes Modal zuverlässig.
+- **TV-optimierte Darstellung**: Entkoppelte Schriftgrößen-Stepper für Rennbildschirm, Menüs und TV-Modale (`90–150 %`), große Startampel & Countdown (+50 %) sowie dauerhaft sichtbares Rennergebnis.
+- **Sichere Tastatur-Navigation**: Rennstarts und Stromfreigaben erfolgen streng ausschließlich per **Leertaste** (niemals versehentlich per `Enter`), `Enter` steuert Pause-Überspringen, Quali-Weiter und Abschluss-Review, zweistellige Restmeter-Eingaben springen automatisch zur nächsten Spur, `ESC` schließt jedes Modal zuverlässig, und `F1` öffnet das integrierte Benutzerhandbuch (DE/EN, im laufenden Rennen gesperrt).
 
-### 7. Meisterschaftstabellen & Saisonkalender
+### 9. Meisterschaftstabellen & Saisonkalender
 - **Saisonverwaltung & Direktstart**: Kachel-Übersicht mit Serien-Logos und Direktstart (`▶ Rennen starten`), automatischem Laden der verknüpften Rennserie und automatischer Ergebnisübernahme bei Rennende (als ausfallsicherer Snapshot).
-- **Flexible Wertungsregeln**: Frei editierbares Punkteschema mit Presets (`DTSW`, `F1`, `Hanse GT / SLP`), Bonuspunkte für Pole (`Q`) und schnellste Runde (`R`), optionale nicht streichbare **Startpunkte pro Rennen**, Streichergebnisse (`Aus`, `Automatisch`, `Fest`), Spalte für **gewertete Läufe (`Gew.`)** sowie optionale **Runden-Spalte** pro Lauf.
+- **Flexible Wertungsregeln**: Frei editierbares Punkteschema mit Presets (`DTSW`, `F1`, `Hanse GT / SLP` bis Platz 20), Bonuspunkte für Pole (`Q`) und schnellste Runde (`R`), optionale nicht streichbare **Startpunkte pro Rennen**, Streichergebnisse (`Aus`, `Automatisch`, `Fest` – per Toggle-Button direkt unter der Tabelle umschaltbar), Spalte für **gewertete Läufe (`Gew.`)** sowie optionale **Runden-Spalte** pro Lauf.
 - **12-Monats-Saisonkalender & Gastbahnen**: Geplante Renntage vorab anlegen, verschieben und direkt Ergebnissen zuordnen – inkl. Gastbahn-Vorschlagsliste.
 - **Direktdruck & Export**: 1-Klick-A4-Querformatdruck (automatisch skaliert), Standalone-HTML-Export für Vereinswebseiten und CSV-Download.
+
+### 10. Zentrales 1-Klick-Backup & Daten-Portabilität
+- **1-Klick JSON-Backup**: Unter *Einstellungen → Allgemein* lassen sich alle Vereinsdaten (Fahrer, Fahrzeuge, Teams, Bahnen, Serien, Ergebnisse und Meisterschaften) jederzeit mit einem Klick sichern und auf einem anderen Rechner wieder einspielen.
 
 ---
 
