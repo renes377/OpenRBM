@@ -1,6 +1,6 @@
 # OpenRBM – Moderner Rennbahnmanager
 
-[![Version](https://img.shields.io/badge/Version-v1.0.2-blue.svg)](#)
+[![Version](https://img.shields.io/badge/Version-v1.0.3-blue.svg)](#)
 [![Lizenz](https://img.shields.io/badge/Lizenz-Proprietary%20Freeware-green.svg)](#)
 
 > **OpenRBM** ist eine moderne, offline-fähige Web- und Desktop-App zur vollständigen Ablösung des proprietären Programms **WinRBM 1.32** für Slotcar-Rennbahnen – kompatibel mit der originalen **Bepfe®-Impulselektronik** (Analog) sowie der **Carrera Digital Control Unit (CU 30352)** via USB & Bluetooth (BLE).
@@ -21,7 +21,7 @@ Für den dauerhaften, komplett browser-unabhängigen Betrieb am Vereinsrechner g
 
 **[OpenRBM für Windows herunterladen (aktuelles Release)](https://github.com/renes377/OpenRBM/releases/latest)**
 
-1. `OpenRBM-1.0.2-win64.zip` herunterladen und in einen beliebigen Ordner entpacken.
+1. `OpenRBM-1.0.3-win64.zip` herunterladen und in einen beliebigen Ordner entpacken.
 2. `OpenRBM.exe` starten (startet in ~1–2 Sekunden, keine Installation erforderlich).
 3. **Updates:** Bei einer neuen Version einfach die neue ZIP entpacken und den alten Programmordner ersetzen – alle Fahrer, Bahnen, Rennen, Meisterschaften und Einstellungen liegen sicher in `%APPDATA%\bepfe-web` und bleiben vollständig erhalten.
 
@@ -29,7 +29,7 @@ Für den dauerhaften, komplett browser-unabhängigen Betrieb am Vereinsrechner g
 
 Für ältere Vereinsrechner mit **Windows 7 (auch 32-Bit)** und ohne Internetanschluss gibt es ein eigenes portables Komplettpaket mit integriertem Supermium-32-Bit-Browser und lokalem Offline-Webserver (keine Installation, keine Adminrechte):
 
-1. `OpenRBM-1.0.2-win7-portable.zip` aus dem **[aktuellen Release](https://github.com/renes377/OpenRBM/releases/latest)** herunterladen und entpacken.
+1. `OpenRBM-1.0.3-win7-portable.zip` aus dem **[aktuellen Release](https://github.com/renes377/OpenRBM/releases/latest)** herunterladen und entpacken.
 2. Den gesamten Ordner vom USB-Stick lokal auf den Vereinsrechner kopieren (z. B. nach `C:\OpenRBM\`; funktioniert aber auch aus jedem anderen Verzeichnis).
 3. **Starten:** Doppelklick auf **`Start-OpenRBM.bat`** (oder Rechtsklick → *Senden an → Desktop (Verknüpfung erstellen)*; optional in den Verknüpfungs-Eigenschaften *Ausführen: Minimiert* und als Symbol `OpenRBM.ico` wählen).
 4. **Feste Adresse & Updates:** `Start-OpenRBM.bat` startet OpenRBM immer unter der festen lokalen Adresse `http://127.0.0.1:4173` mit eigenem Profilordner `profil\`. Bei einem späteren Update einfach nur den Ordner `www\` (sowie ggf. `Start-OpenRBM.bat` / `server.ps1`) ersetzen und **`profil\` sowie `browser\` unverändert behalten** – alle Vereinsdaten bleiben dadurch vollständig erhalten.
