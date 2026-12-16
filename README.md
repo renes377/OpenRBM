@@ -23,7 +23,7 @@ Auf dem iPad unterstützen Safari, Chrome und Edge aufgrund von Apple-Vorgaben (
 2. **Wichtig:** Die `Control_Unit` darf **nicht** in den iPad-Bluetooth-Einstellungen verbunden sein (falls sie dort als *Verbunden* steht: antippen → *Trennen* / *Dieses Gerät ignorieren* und ggf. die Carrera-App schließen).
 3. In **Bluefy** die Adresse `https://renes377.github.io/OpenRBM/` öffnen.
 4. Unter *Einstellungen → Verbindungen* das Profil **Carrera Digital CU 30352** wählen und auf **Bluetooth verbinden** tippen.
-5. In der Geräteliste **`Control_Unit`** auswählen *(Tipp: Den Schalter für automatische Hintergrundverbindungen erst aktivieren, wenn die richtige `Control_Unit` verbunden ist; falsche Zuordnungen lassen sich in den Bluefy-Einstellungen durch Nach-links-Wischen wieder löschen)*.
+5. In der Geräteliste **`Control_Unit`** auswählen *(Wichtig: Den Bluefy-Schalter für automatische Hintergrundverbindungen **ausgeschaltet lassen** – sonst schlägt die Verbindung fehl; die CU beim erneuten Öffnen der App einfach kurz wieder verbinden. Falls der Schalter versehentlich aktiviert wurde, den Eintrag in den Bluefy-Einstellungen durch Nach-links-Wischen wieder löschen)*.
 
 ## Windows Desktop-App (Offline `.exe`, Windows 10 / 11 64-Bit)
 
